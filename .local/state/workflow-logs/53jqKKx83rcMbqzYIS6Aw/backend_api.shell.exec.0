@@ -1,0 +1,86 @@
+Applied migrations: 4
+Current schema version: 4
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+  - 0004_team_max_size.sql
+[Sun Apr 26 08:53:12 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Sun Apr 26 08:53:13 2026] 127.0.0.1:40132 Accepted
+[Sun Apr 26 08:53:13 2026] 127.0.0.1:40132 [404]: GET /
+[Sun Apr 26 08:53:13 2026] 127.0.0.1:40132 Closing
+[Sun Apr 26 08:53:19 2026] 127.0.0.1:44886 Accepted
+[Sun Apr 26 08:53:19 2026] 127.0.0.1:44886 [404]: GET /favicon.ico
+[Sun Apr 26 08:53:19 2026] 127.0.0.1:44886 Closing
+[Sun Apr 26 08:53:26 2026] 127.0.0.1:44890 Accepted
+[Sun Apr 26 08:53:26 2026] 127.0.0.1:44890 [401]: GET /api/admin/teams
+[Sun Apr 26 08:53:26 2026] 127.0.0.1:44890 Closing
+[Sun Apr 26 08:53:26 2026] 127.0.0.1:44892 Accepted
+[Sun Apr 26 08:53:26 2026] 127.0.0.1:44892 [401]: GET /api/admin/teams
+[Sun Apr 26 08:53:26 2026] 127.0.0.1:44892 Closing
+[Sun Apr 26 08:53:31 2026] 127.0.0.1:60990 Accepted
+[Sun Apr 26 08:53:32 2026] 127.0.0.1:60990 [401]: POST /api/admin/login
+[Sun Apr 26 08:53:32 2026] 127.0.0.1:60990 Closing
+[Sun Apr 26 08:53:32 2026] 127.0.0.1:32768 Accepted
+[Sun Apr 26 08:53:32 2026] 127.0.0.1:32768 [401]: GET /api/admin/offices
+[Sun Apr 26 08:53:32 2026] 127.0.0.1:32768 Closing
+[Sun Apr 26 08:53:32 2026] 127.0.0.1:32772 Accepted
+[Sun Apr 26 08:53:32 2026] 127.0.0.1:32772 [401]: GET /api/admin/teams
+[Sun Apr 26 08:53:32 2026] 127.0.0.1:32772 Closing
+[Sun Apr 26 08:53:32 2026] 127.0.0.1:32784 Accepted
+[Sun Apr 26 08:53:32 2026] 127.0.0.1:32784 [401]: GET /api/admin/staff
+[Sun Apr 26 08:53:32 2026] 127.0.0.1:32784 Closing
+[Sun Apr 26 08:53:38 2026] 127.0.0.1:40462 Accepted
+[Sun Apr 26 08:53:38 2026] 127.0.0.1:40462 [401]: POST /api/admin/login
+[Sun Apr 26 08:53:38 2026] 127.0.0.1:40462 Closing
+[Sun Apr 26 08:53:39 2026] 127.0.0.1:40474 Accepted
+[Sun Apr 26 08:53:39 2026] 127.0.0.1:40474 [401]: GET /api/admin/offices
+[Sun Apr 26 08:53:39 2026] 127.0.0.1:40474 Closing
+[Sun Apr 26 08:53:39 2026] 127.0.0.1:40478 Accepted
+[Sun Apr 26 08:53:39 2026] 127.0.0.1:40478 [401]: GET /api/admin/teams
+[Sun Apr 26 08:53:39 2026] 127.0.0.1:40478 Closing
+[Sun Apr 26 08:53:39 2026] 127.0.0.1:40488 Accepted
+[Sun Apr 26 08:53:39 2026] 127.0.0.1:40488 [401]: GET /api/admin/staff
+[Sun Apr 26 08:53:39 2026] 127.0.0.1:40488 Closing
+[Sun Apr 26 08:53:42 2026] 127.0.0.1:40504 Accepted
+[Sun Apr 26 08:53:42 2026] 127.0.0.1:40504 [401]: POST /api/admin/login
+[Sun Apr 26 08:53:42 2026] 127.0.0.1:40504 Closing
+[Sun Apr 26 08:54:11 2026] 127.0.0.1:36958 Accepted
+[Sun Apr 26 08:54:11 2026] 127.0.0.1:36958 [200]: POST /api/admin/login
+[Sun Apr 26 08:54:12 2026] 127.0.0.1:36958 Closing
+[Sun Apr 26 08:54:12 2026] 127.0.0.1:36974 Accepted
+[Sun Apr 26 08:54:12 2026] 127.0.0.1:36974 [200]: GET /api/admin/offices
+[Sun Apr 26 08:54:12 2026] 127.0.0.1:36974 Closing
+[Sun Apr 26 08:54:12 2026] 127.0.0.1:36982 Accepted
+[Sun Apr 26 08:54:12 2026] 127.0.0.1:36982 [201]: POST /api/admin/offices
+[Sun Apr 26 08:54:12 2026] 127.0.0.1:36982 Closing
+[Sun Apr 26 08:54:12 2026] 127.0.0.1:36996 Accepted
+[Sun Apr 26 08:54:12 2026] 127.0.0.1:36996 [201]: POST /api/admin/teams
+[Sun Apr 26 08:54:12 2026] 127.0.0.1:36996 Closing
+[Sun Apr 26 08:54:12 2026] 127.0.0.1:37008 Accepted
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37008 [201]: POST /api/admin/staff
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37008 Closing
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37016 Accepted
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37016 [200]: GET /api/admin/staff
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37016 Closing
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37030 Accepted
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37030 [200]: POST /api/admin/staff/01KQ4FY4M1Q5QP38P8AXPMHM7S/block
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37030 Closing
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37044 Accepted
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37044 [200]: POST /api/admin/staff/01KQ4FY4M1Q5QP38P8AXPMHM7S/unblock
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37044 Closing
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37056 Accepted
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37056 [400]: PATCH /api/admin/teams/01KQ4FY486QFQRT1B32A91B606
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37056 Closing
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37070 Accepted
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37070 [200]: PATCH /api/admin/teams/01KQ4FY486QFQRT1B32A91B606
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37070 Closing
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37072 Accepted
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37072 [409]: POST /api/admin/staff
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37072 Closing
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37082 Accepted
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37082 [200]: DELETE /api/admin/staff/01KQ4FY4M1Q5QP38P8AXPMHM7S
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37082 Closing
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37088 Accepted
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37088 [409]: DELETE /api/admin/teams/01KQ4FY486QFQRT1B32A91B606
+[Sun Apr 26 08:54:13 2026] 127.0.0.1:37088 Closing

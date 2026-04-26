@@ -1,0 +1,17 @@
+Applied migrations: (none)
+Current schema version: 1
+Discovered files:
+  - 0001_init.sql
+[Sun Apr 26 05:08:14 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Sun Apr 26 05:09:41 2026] 127.0.0.1:55460 Accepted
+[Sun Apr 26 05:09:41 2026] 127.0.0.1:55460 [401]: POST /api/client/login
+[Sun Apr 26 05:09:41 2026] 127.0.0.1:55460 Closing
+[Sun Apr 26 05:10:00 2026] 127.0.0.1:60166 Accepted
+[Sun Apr 26 05:10:01 2026] 127.0.0.1:60166 [401]: POST /api/client/login
+[Sun Apr 26 05:10:01 2026] 127.0.0.1:60166 Closing
+[Sun Apr 26 05:10:39 2026] 127.0.0.1:46152 Accepted
+[Sun Apr 26 05:10:39 2026] 127.0.0.1:46152 [201]: POST /api/client/register
+[Sun Apr 26 05:10:39 2026] 127.0.0.1:46152 Closing
+[Sun Apr 26 05:10:40 2026] 127.0.0.1:46168 Accepted
+[Sun Apr 26 05:10:40 2026] 127.0.0.1:46168 [500]: GET /api/client/me
+[Sun Apr 26 05:10:40 2026] 127.0.0.1:46168 Closing

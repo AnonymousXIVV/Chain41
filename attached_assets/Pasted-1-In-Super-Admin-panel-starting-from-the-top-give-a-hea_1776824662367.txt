@@ -1,0 +1,14 @@
+1.)In Super Admin panel starting from the top, give a healthy space between the label Super Admin Panel anddthe word dashbaord because they are overlapping
+2.)On hovering on menu items on the header menu ontop of under leads (hoveing on lead management, lead upload, balances etc) the color is too yellow (the hovering color) i hate that yello color, re move it and maybe put light grey, same on the menu on top on super admin header
+3.)On tables on super admin tables, its useless to have buttons of same color yellow next to each other (use different logical colors e,g enter use green color, delete use red etc)
+4.)The check mark boxes on the lead management tables are too big and ugly
+5.)On agent portfolio the table with leads has an ugly and big dropdown filter icon and i hate it the design and its too big
+6.)The text is too bold atlast for attributes let it be bold but for other values, like normal binance font weight and design like binance
+7.)The comment section should be aligned with the status workflow section or box
+8.)Assigned by only gives the las name to assign the lead, e,g team leader
+9.)The status when i choose it should also have a save buttton below the dropdown to save the selected status and it goes into the workflow. In the status workflow, always put the name of the agent who last changed the status and so there is name of the agent date and time and status he updated to (status in a uncolored plain tag with colored borders) then an arrow showing again who changed the status etc
+10.) Change Stage to status (and dont make status tags too long like that), on drop down instead of saying status now change it to select status
+11.)Generally the feeling os the Super Admin panel or CRM is a bit too cheap, especially on larger mornitor screens, the text is not clear enough, the general tough or feeling of the app is a bit off, the color is very good on small screens but i cannot feel it at all and in larger monitor screens its awful
+s
+13.)The side bar on the main app has an ugly color, it should have a color consistent with the pages and the header on the main app is not aligned with the side bar header. The hovering yellow color on the sidebar menu is bad, it should be light grey and when hovering the hovering color has borders, remove them
+14.)the credit cards are ugly, the glassy one (written virtual) is supposed to be blue, the labels on the cards are not supposed to be in grey tags or any tags at all but just Platinum, Gold etc and the one written virtual is supposed to be labeled as Premium

@@ -1,0 +1,28 @@
+Applied migrations: (none)
+Current schema version: 3
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+[Sun Apr 26 08:16:01 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59214 Accepted
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59214 [200]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/kyc/approve
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59214 Closing
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59222 Accepted
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59222 [409]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/kyc/approve
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59222 Closing
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59230 Accepted
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59230 [200]: POST /api/admin/users/01KQ39ANT0TEBVCFJSMRS3SXF5/kyc/reject
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59230 Closing
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59240 Accepted
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59240 [409]: POST /api/admin/users/01KQ39ANT0TEBVCFJSMRS3SXF5/kyc/reject
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59240 Closing
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59242 Accepted
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59242 [200]: POST /api/admin/users/01KQ39ANT0TEBVCFJSMRS3SXF5/kyc/approve
+[Sun Apr 26 08:16:31 2026] 127.0.0.1:59242 Closing
+[Sun Apr 26 08:16:32 2026] 127.0.0.1:59246 Accepted
+[Sun Apr 26 08:16:32 2026] 127.0.0.1:59246 [404]: POST /api/admin/users/FAKEID999/kyc/approve
+[Sun Apr 26 08:16:32 2026] 127.0.0.1:59246 Closing
+[Sun Apr 26 08:16:32 2026] 127.0.0.1:59250 Accepted
+[Sun Apr 26 08:16:32 2026] 127.0.0.1:59250 [201]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/cards
+[Sun Apr 26 08:16:32 2026] 127.0.0.1:59250 Closing

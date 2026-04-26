@@ -1,0 +1,105 @@
+Applied migrations: 2
+Current schema version: 1
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+[Sun Apr 26 05:10:49 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Sun Apr 26 05:10:50 2026] 127.0.0.1:51782 Accepted
+[Sun Apr 26 05:10:50 2026] 127.0.0.1:51782 [404]: GET /
+[Sun Apr 26 05:10:50 2026] 127.0.0.1:51782 Closing
+[Sun Apr 26 05:10:51 2026] 127.0.0.1:51790 Accepted
+[Sun Apr 26 05:10:51 2026] 127.0.0.1:51790 [404]: GET /favicon.ico
+[Sun Apr 26 05:10:51 2026] 127.0.0.1:51790 Closing
+[Sun Apr 26 05:11:40 2026] 127.0.0.1:38496 Accepted
+[Sun Apr 26 05:11:40 2026] 127.0.0.1:38496 [200]: POST /api/client/login
+[Sun Apr 26 05:11:40 2026] 127.0.0.1:38496 Closing
+[Sun Apr 26 05:11:47 2026] 127.0.0.1:43590 Accepted
+[Sun Apr 26 05:11:47 2026] 127.0.0.1:43590 [200]: GET /api/client/me
+[Sun Apr 26 05:11:47 2026] 127.0.0.1:43590 Closing
+[Sun Apr 26 05:11:48 2026] 127.0.0.1:43594 Accepted
+[Sun Apr 26 05:11:48 2026] 127.0.0.1:43594 [200]: GET /api/client/me
+[Sun Apr 26 05:11:48 2026] 127.0.0.1:43594 Closing
+[Sun Apr 26 05:11:49 2026] 127.0.0.1:43602 Accepted
+[Sun Apr 26 05:11:49 2026] 127.0.0.1:43602 [200]: GET /api/client/me
+[Sun Apr 26 05:11:49 2026] 127.0.0.1:43602 Closing
+[Sun Apr 26 05:11:49 2026] 127.0.0.1:43610 Accepted
+[Sun Apr 26 05:11:49 2026] 127.0.0.1:43610 [200]: GET /api/client/me
+[Sun Apr 26 05:11:49 2026] 127.0.0.1:43610 Closing
+[Sun Apr 26 05:11:59 2026] 127.0.0.1:59832 Accepted
+[Sun Apr 26 05:11:59 2026] 127.0.0.1:59832 [200]: POST /api/client/login
+[Sun Apr 26 05:11:59 2026] 127.0.0.1:59832 Closing
+[Sun Apr 26 05:11:59 2026] 127.0.0.1:59836 Accepted
+[Sun Apr 26 05:11:59 2026] 127.0.0.1:59836 [200]: GET /api/client/me
+[Sun Apr 26 05:11:59 2026] 127.0.0.1:59836 Closing
+[Sun Apr 26 05:11:59 2026] 127.0.0.1:59840 Accepted
+[Sun Apr 26 05:11:59 2026] 127.0.0.1:59840 [200]: POST /api/client/login
+[Sun Apr 26 05:11:59 2026] 127.0.0.1:59840 Closing
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59850 Accepted
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59850 [200]: POST /api/client/logout-everywhere
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59850 Closing
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59864 Accepted
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59864 [401]: GET /api/client/me
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59864 Closing
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59876 Accepted
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59876 [401]: GET /api/client/me
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59876 Closing
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59882 Accepted
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59882 [200]: POST /api/client/login
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59882 Closing
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59898 Accepted
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59898 [200]: GET /api/client/me
+[Sun Apr 26 05:12:00 2026] 127.0.0.1:59898 Closing
+[Sun Apr 26 05:12:22 2026] 127.0.0.1:46182 Accepted
+[Sun Apr 26 05:12:22 2026] 127.0.0.1:46182 [200]: GET /api/client/me
+[Sun Apr 26 05:12:22 2026] 127.0.0.1:46182 Closing
+[Sun Apr 26 05:12:22 2026] 127.0.0.1:46188 Accepted
+[Sun Apr 26 05:12:22 2026] 127.0.0.1:46188 [200]: GET /api/client/me
+[Sun Apr 26 05:12:22 2026] 127.0.0.1:46188 Closing
+[Sun Apr 26 05:12:23 2026] 127.0.0.1:46196 Accepted
+[Sun Apr 26 05:12:23 2026] 127.0.0.1:46196 [200]: GET /api/client/me
+[Sun Apr 26 05:12:23 2026] 127.0.0.1:46196 Closing
+[Sun Apr 26 05:12:23 2026] 127.0.0.1:46206 Accepted
+[Sun Apr 26 05:12:23 2026] 127.0.0.1:46206 [200]: GET /api/client/me
+[Sun Apr 26 05:12:23 2026] 127.0.0.1:46206 Closing
+[Sun Apr 26 05:12:32 2026] 127.0.0.1:49048 Accepted
+[Sun Apr 26 05:12:32 2026] 127.0.0.1:49048 [200]: GET /api/client/me
+[Sun Apr 26 05:12:32 2026] 127.0.0.1:49048 Closing
+[Sun Apr 26 05:12:32 2026] 127.0.0.1:49054 Accepted
+[Sun Apr 26 05:12:32 2026] 127.0.0.1:49054 [200]: GET /api/client/me
+[Sun Apr 26 05:12:32 2026] 127.0.0.1:49054 Closing
+[Sun Apr 26 05:12:32 2026] 127.0.0.1:49062 Accepted
+[Sun Apr 26 05:12:32 2026] 127.0.0.1:49062 [200]: GET /api/client/me
+[Sun Apr 26 05:12:32 2026] 127.0.0.1:49062 Closing
+[Sun Apr 26 05:12:32 2026] 127.0.0.1:49064 Accepted
+[Sun Apr 26 05:12:32 2026] 127.0.0.1:49064 [200]: GET /api/client/me
+[Sun Apr 26 05:12:32 2026] 127.0.0.1:49064 Closing
+[Sun Apr 26 05:12:35 2026] 127.0.0.1:49080 Accepted
+[Sun Apr 26 05:12:35 2026] 127.0.0.1:49080 [200]: GET /api/client/me
+[Sun Apr 26 05:12:35 2026] 127.0.0.1:49080 Closing
+[Sun Apr 26 05:12:35 2026] 127.0.0.1:49090 Accepted
+[Sun Apr 26 05:12:35 2026] 127.0.0.1:49090 [200]: GET /api/client/me
+[Sun Apr 26 05:12:35 2026] 127.0.0.1:49090 Closing
+[Sun Apr 26 05:12:35 2026] 127.0.0.1:49104 Accepted
+[Sun Apr 26 05:12:35 2026] 127.0.0.1:49104 [200]: GET /api/client/me
+[Sun Apr 26 05:12:35 2026] 127.0.0.1:49104 Closing
+[Sun Apr 26 05:12:35 2026] 127.0.0.1:49110 Accepted
+[Sun Apr 26 05:12:35 2026] 127.0.0.1:49110 [200]: GET /api/client/me
+[Sun Apr 26 05:12:35 2026] 127.0.0.1:49110 Closing
+[Sun Apr 26 05:13:27 2026] 127.0.0.1:60778 Accepted
+[Sun Apr 26 05:13:27 2026] 127.0.0.1:60778 [200]: GET /api/client/me
+[Sun Apr 26 05:13:27 2026] 127.0.0.1:60778 Closing
+[Sun Apr 26 05:13:27 2026] 127.0.0.1:53672 Accepted
+[Sun Apr 26 05:13:27 2026] 127.0.0.1:53672 [200]: GET /api/client/me
+[Sun Apr 26 05:13:27 2026] 127.0.0.1:53672 Closing
+[Sun Apr 26 05:14:28 2026] 127.0.0.1:54158 Accepted
+[Sun Apr 26 05:14:28 2026] 127.0.0.1:54158 [200]: POST /api/client/login
+[Sun Apr 26 05:14:28 2026] 127.0.0.1:54158 Closing
+[Sun Apr 26 05:14:28 2026] 127.0.0.1:54170 Accepted
+[Sun Apr 26 05:14:28 2026] 127.0.0.1:54170 [200]: GET /api/client/me
+[Sun Apr 26 05:14:28 2026] 127.0.0.1:54170 Closing
+[Sun Apr 26 05:14:28 2026] 127.0.0.1:54184 Accepted
+[Sun Apr 26 05:14:28 2026] 127.0.0.1:54184 [200]: POST /api/client/logout-everywhere
+[Sun Apr 26 05:14:28 2026] 127.0.0.1:54184 Closing
+[Sun Apr 26 05:14:28 2026] 127.0.0.1:54192 Accepted
+[Sun Apr 26 05:14:28 2026] 127.0.0.1:54192 [401]: GET /api/client/me
+[Sun Apr 26 05:14:28 2026] 127.0.0.1:54192 Closing

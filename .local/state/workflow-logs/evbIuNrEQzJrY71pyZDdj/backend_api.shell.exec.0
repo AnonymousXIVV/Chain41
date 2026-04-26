@@ -1,0 +1,46 @@
+Applied migrations: (none)
+Current schema version: 3
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+[Sun Apr 26 08:12:30 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Sun Apr 26 08:12:56 2026] 127.0.0.1:39750 Accepted
+[Sun Apr 26 08:12:56 2026] 127.0.0.1:39750 [409]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/cards
+[Sun Apr 26 08:12:56 2026] 127.0.0.1:39750 Closing
+[Sun Apr 26 08:12:56 2026] 127.0.0.1:39758 Accepted
+[Sun Apr 26 08:12:56 2026] 127.0.0.1:39758 [403]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/cards
+[Sun Apr 26 08:12:56 2026] 127.0.0.1:39758 Closing
+[Sun Apr 26 08:12:57 2026] 127.0.0.1:39760 Accepted
+[Sun Apr 26 08:12:57 2026] 127.0.0.1:39760 [404]: POST /api/admin/users/DEADBEEF999/cards
+[Sun Apr 26 08:12:57 2026] 127.0.0.1:39760 Closing
+[Sun Apr 26 08:12:57 2026] 127.0.0.1:39766 Accepted
+[Sun Apr 26 08:12:57 2026] 127.0.0.1:39766 [409]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/cards
+[Sun Apr 26 08:12:57 2026] 127.0.0.1:39766 Closing
+[Sun Apr 26 08:12:57 2026] 127.0.0.1:39780 Accepted
+[Sun Apr 26 08:12:57 2026] 127.0.0.1:39780 [409]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/cards
+[Sun Apr 26 08:12:57 2026] 127.0.0.1:39780 Closing
+[Sun Apr 26 08:12:57 2026] 127.0.0.1:39786 Accepted
+[Sun Apr 26 08:12:57 2026] 127.0.0.1:39786 [409]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/cards
+[Sun Apr 26 08:12:57 2026] 127.0.0.1:39786 Closing
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55678 Accepted
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55678 [400]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/cards
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55678 Closing
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55686 Accepted
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55686 [400]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/cards
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55686 Closing
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55690 Accepted
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55690 [400]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/cards
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55690 Closing
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55696 Accepted
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55696 [400]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/cards
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55696 Closing
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55710 Accepted
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55710 [201]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/cards
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55710 Closing
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55716 Accepted
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55716 [409]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/cards
+[Sun Apr 26 08:13:20 2026] 127.0.0.1:55716 Closing
+[Sun Apr 26 08:13:21 2026] 127.0.0.1:55722 Accepted
+[Sun Apr 26 08:13:21 2026] 127.0.0.1:55722 [200]: GET /api/client/cards
+[Sun Apr 26 08:13:21 2026] 127.0.0.1:55722 Closing

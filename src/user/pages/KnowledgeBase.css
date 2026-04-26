@@ -1,0 +1,56 @@
+.knowledge-base-container {
+  padding: 20px;
+}
+
+.knowledge-base-container input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #3F434F;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  background-color: #1B1D23;
+  color: #E9E9E9;
+  font-size: 13px;
+}
+
+.knowledge-base-container input::placeholder {
+  color: #6D6F78;
+}
+
+.knowledge-base-container input:focus {
+  outline: none;
+  border-color: #F3BA2F;
+}
+
+.articles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.article-card {
+  background-color: #1B1D23;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #3F434F;
+  transition: all 0.2s;
+}
+
+.article-card:hover {
+  border-color: #F3BA2F;
+  box-shadow: 0 4px 12px rgba(243, 186, 47, 0.08);
+}
+
+.article-card h2 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #E9E9E9;
+}
+
+.article-card .category {
+  font-style: normal;
+  color: #A9AAB3;
+  margin-bottom: 8px;
+  font-size: 12px;
+}

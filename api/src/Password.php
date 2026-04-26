@@ -1,0 +1,42 @@
+<?php
+declare(strict_types=1);
+
+namespace CIQ;
+
+/**
+ * Password hashing wrapper.
+ *
+ * Uses PASSWORD_BCRYPT cost 12 — strong enough for an admin panel, fast
+ * enough that login latency stays well under 250 ms on the dev container.
+ * verify() is constant-time (delegates to PHP's password_verify).
+ */
+final class Password
+{
+    private const COST = 12;
+
+    public static function hash(string $plain): string
+    {
+        if ($plain === '') {
+            throw new \InvalidArgumentException('password cannot be empty');
+        }
+        $hash = password_hash($plain, PASSWORD_BCRYPT, ['cost' => self::COST]);
+        if ($hash === false) {
+            throw new \RuntimeException('password_hash failed');
+        }
+        return $hash;
+    }
+
+    public static function verify(string $plain, string $hash): bool
+    {
+        if ($plain === '' || $hash === '') {
+            return false;
+        }
+        return password_verify($plain, $hash);
+    }
+
+    /** True if the stored hash should be re-hashed (cost or algo changed). */
+    public static function needsRehash(string $hash): bool
+    {
+        return password_needs_rehash($hash, PASSWORD_BCRYPT, ['cost' => self::COST]);
+    }
+}

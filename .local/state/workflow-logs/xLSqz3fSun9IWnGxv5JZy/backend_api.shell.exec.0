@@ -1,0 +1,61 @@
+Applied migrations: (none)
+Current schema version: 3
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+[Sun Apr 26 08:05:29 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Sun Apr 26 08:05:34 2026] 127.0.0.1:47410 Accepted
+[Sun Apr 26 08:05:34 2026] 127.0.0.1:47410 [503]: GET /api/health
+[Sun Apr 26 08:05:34 2026] 127.0.0.1:47410 Closing
+[Sun Apr 26 08:05:41 2026] 127.0.0.1:47418 Accepted
+[Sun Apr 26 08:05:41 2026] 127.0.0.1:47418 [503]: GET /api/health
+[Sun Apr 26 08:05:41 2026] 127.0.0.1:47418 Closing
+[Sun Apr 26 08:05:46 2026] 127.0.0.1:32862 Accepted
+[Sun Apr 26 08:05:46 2026] 127.0.0.1:32862 [503]: GET /api/health
+[Sun Apr 26 08:05:46 2026] 127.0.0.1:32862 Closing
+[Sun Apr 26 08:06:00 2026] 127.0.0.1:34010 Accepted
+[Sun Apr 26 08:06:00 2026] 127.0.0.1:34010 [401]: POST /api/admin/login
+[Sun Apr 26 08:06:00 2026] 127.0.0.1:34010 Closing
+[Sun Apr 26 08:06:00 2026] 127.0.0.1:34016 Accepted
+[Sun Apr 26 08:06:00 2026] 127.0.0.1:34016 [401]: GET /api/admin/users
+[Sun Apr 26 08:06:00 2026] 127.0.0.1:34016 Closing
+[Sun Apr 26 08:06:05 2026] 127.0.0.1:53810 Accepted
+[Sun Apr 26 08:06:05 2026] 127.0.0.1:53810 [401]: POST /api/admin/login
+[Sun Apr 26 08:06:05 2026] 127.0.0.1:53810 Closing
+[Sun Apr 26 08:06:31 2026] 127.0.0.1:55342 Accepted
+[Sun Apr 26 08:06:31 2026] 127.0.0.1:55342 [200]: POST /api/admin/login
+[Sun Apr 26 08:06:31 2026] 127.0.0.1:55342 Closing
+[Sun Apr 26 08:06:31 2026] 127.0.0.1:55346 Accepted
+[Sun Apr 26 08:06:31 2026] 127.0.0.1:55346 [401]: GET /api/admin/users
+[Sun Apr 26 08:06:31 2026] 127.0.0.1:55346 Closing
+[Sun Apr 26 08:06:31 2026] 127.0.0.1:55350 Accepted
+[Sun Apr 26 08:06:31 2026] 127.0.0.1:55350 [401]: GET /api/admin/users?limit=2&offset=0
+[Sun Apr 26 08:06:31 2026] 127.0.0.1:55350 Closing
+[Sun Apr 26 08:06:31 2026] 127.0.0.1:55352 Accepted
+[Sun Apr 26 08:06:31 2026] 127.0.0.1:55352 [401]: GET /api/admin/users?search=alice
+[Sun Apr 26 08:06:31 2026] 127.0.0.1:55352 Closing
+[Sun Apr 26 08:06:32 2026] 127.0.0.1:55368 Accepted
+[Sun Apr 26 08:06:32 2026] 127.0.0.1:55368 [401]: GET /api/admin/users?status=Active
+[Sun Apr 26 08:06:32 2026] 127.0.0.1:55368 Closing
+[Sun Apr 26 08:06:47 2026] 127.0.0.1:52418 Accepted
+[Sun Apr 26 08:06:47 2026] 127.0.0.1:52418 [200]: GET /api/admin/users
+[Sun Apr 26 08:06:47 2026] 127.0.0.1:52418 Closing
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44842 Accepted
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44842 [200]: GET /api/admin/users?limit=2&offset=0
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44842 Closing
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44854 Accepted
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44854 [200]: GET /api/admin/users?limit=2&offset=2
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44854 Closing
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44862 Accepted
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44862 [200]: GET /api/admin/users?search=alice
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44862 Closing
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44870 Accepted
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44870 [200]: GET /api/admin/users?status=Active
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44870 Closing
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44882 Accepted
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44882 [400]: GET /api/admin/users?status=Unknown
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44882 Closing
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44884 Accepted
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44884 [400]: GET /api/admin/users?offset=-1
+[Sun Apr 26 08:07:06 2026] 127.0.0.1:44884 Closing

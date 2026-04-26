@@ -1,0 +1,47 @@
+.user-details-container {
+  padding: 20px;
+}
+
+.user-details-container a {
+  text-decoration: none;
+  color: #F3BA2F;
+  margin-bottom: 8px;
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.user-details-container a:hover {
+  color: #f4c747;
+}
+
+.user-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.user-details-card {
+  background-color: #1B1D23;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #3F434F;
+}
+
+.user-details-card.full-width {
+  grid-column: 1 / -1;
+}
+
+.user-details-card h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #E9E9E9;
+}
+
+.balance {
+  font-size: 24px;
+  font-weight: 600;
+  color: #F3BA2F;
+}

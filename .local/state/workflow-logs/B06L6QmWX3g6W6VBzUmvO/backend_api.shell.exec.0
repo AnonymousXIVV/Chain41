@@ -1,0 +1,7 @@
+Applied migrations: (none)
+Current schema version: 3
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+[Sun Apr 26 08:39:01 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
